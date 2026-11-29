@@ -52,14 +52,33 @@ Three distinct roles are enforced across the platform:
 
 ---
 
-## 4. Setup and Installation
+## 4. Application Screenshots
 
-### 4.1. Prerequisites
+### 4.1. Dashboard
+![MedNavigator-AI dashboard](docs/screenshots/dashboard.png)
+
+### 4.2. Medical Query
+![Medical query interface](docs/screenshots/query.png)
+
+### 4.3. Diagnostic Assistant
+![Diagnostic Assistant interface](docs/screenshots/diagnostic.png)
+
+### 4.4. Knowledge Base
+![Knowledge Base interface](docs/screenshots/knowledge-base.png)
+
+### 4.5. Login
+![MedNavigator-AI login screen](docs/screenshots/login.png)
+
+---
+
+## 5. Setup and Installation
+
+### 5.1. Prerequisites
 - Node.js (v18+)
 - Python (3.11+)
 - Google Gemini API Key (or OpenAI / Anthropic Key)
 
-### 4.2. Backend Setup
+### 5.2. Backend Setup
 1. Navigate to the `backend/` directory:
    ```bash
    cd backend
@@ -82,7 +101,7 @@ Three distinct roles are enforced across the platform:
    uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
    ```
 
-### 4.3. Frontend Setup
+### 5.3. Frontend Setup
 1. Navigate to the `frontend/` directory:
    ```bash
    cd frontend
@@ -99,14 +118,14 @@ Three distinct roles are enforced across the platform:
 
 ---
 
-## 5. Security & Privacy Considerations
+## 6. Security & Privacy Considerations
 - **No PHI Storage**: The application is designed to process symptoms in-memory. Clinicians are warned not to enter Protected Health Information (PHI) such as names, MRNs, or dates of birth.
 - **Encryption**: Sensitive database fields (where applicable) are encrypted using Fernet symmetric encryption.
 - **Local Vectors**: ChromaDB runs locally, ensuring that medical guidelines and ingested documents never leave your server's perimeter.
 
 ---
 
-## 6. API Reference (Key Endpoints)
+## 7. API Reference (Key Endpoints)
 
 - `POST /api/auth/login`: Authenticate and receive JWT token.
 - `POST /api/query/`: Submit a general medical query (RAG).
