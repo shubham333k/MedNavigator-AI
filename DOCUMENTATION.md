@@ -1,8 +1,8 @@
-# Healthcare Knowledge Navigator for Clinicians
+# MedNavigator-AI
 **Comprehensive Documentation**
 
 ## 1. Project Overview
-The **Healthcare Knowledge Navigator** is an AI-powered clinical decision support system designed specifically for healthcare professionals. It provides evidence-based answers to medical queries and assists in differential diagnosis through an interactive AI assistant. The system leverages Retrieval-Augmented Generation (RAG) to ground its responses in verified medical literature (e.g., PubMed, uploaded clinical guidelines) and uses a robust Role-Based Access Control (RBAC) model to ensure security and compliance.
+The **MedNavigator-AI** is an AI-powered clinical decision support system designed specifically for healthcare professionals. It provides evidence-based answers to medical queries and assists in differential diagnosis through an interactive AI assistant. The system leverages Retrieval-Augmented Generation (RAG) to ground its responses in verified medical literature (e.g., PubMed, uploaded clinical guidelines) and uses a robust Role-Based Access Control (RBAC) model to ensure security and compliance.
 
 ---
 
