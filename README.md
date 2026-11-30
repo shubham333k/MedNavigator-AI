@@ -33,6 +33,7 @@
 - [API Reference](#-api-reference)
 - [Screenshots](#-screenshots)
 - [Security and HIPAA-aligned Controls](#-security-and-hipaa-aligned-controls)
+- [Benchmarks](#-benchmarks)
 - [Testing](#-testing)
 - [Troubleshooting](#-troubleshooting)
 - [Contributing](#-contributing)
@@ -325,6 +326,22 @@ Production deployments still require a formal security review, infrastructure co
 
 ---
 
+## 📊 Benchmarks
+
+Measured with `backend/scripts/mednavigator_eval.py` against a running backend, using the built-in sample knowledge base (5 clinical documents loaded through `/api/ingest/sample-data`) and the default model configuration.
+
+| Metric | Result |
+|---|---|
+| Test set | 12 clinical questions over 5 documents |
+| Answers with at least one source citation | 12 / 12 |
+| Expected source document cited | 12 / 12 |
+| Average citations per answer | 2.4 |
+| Median latency (server-reported) | 2.3 s (mean 3.8 s, max 10.5 s) |
+
+Notes: the test set is small and hand-written, so the results are indicative only. The "expected source" check verifies that the relevant document appears among the cited sources; it does not grade the medical correctness of the answer. Latency depends on the Gemini API and the network.
+
+---
+
 ## 🧪 Testing
 
 Backend:
@@ -341,6 +358,12 @@ Frontend:
 cd frontend
 npm run type-check
 npm run build
+~~~~
+
+Retrieval evaluation (backend running on port 8000; `--load-sample` is only needed on the first run):
+
+~~~~powershell
+python backend/scripts/mednavigator_eval.py --load-sample
 ~~~~
 
 The repository CI workflow installs dependencies and runs backend and frontend checks automatically.

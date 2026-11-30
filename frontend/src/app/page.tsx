@@ -80,7 +80,7 @@ export default function DashboardPage() {
               <div style={{ display: 'flex', alignItems: 'center', gap: 'var(--space-3)', marginBottom: 'var(--space-4)' }}>
                 <div style={{ width: 48, height: 48, background: 'var(--gradient-brand)', borderRadius: 'var(--radius-lg)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.5rem', boxShadow: 'var(--shadow-glow-sm)' }}>🏥</div>
                 <div>
-                  <span className="badge badge-success" style={{ marginBottom: 4, display: 'inline-flex' }}>HIPAA Compliant</span>
+                  <span className="badge badge-success" style={{ marginBottom: 4, display: 'inline-flex' }}>HIPAA-aligned</span>
                 </div>
               </div>
               <h1 style={{ fontSize: '2rem', marginBottom: 'var(--space-3)' }}>

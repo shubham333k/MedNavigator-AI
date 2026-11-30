@@ -159,7 +159,7 @@ export default function Sidebar({ history = [] }: SidebarProps) {
             background: 'var(--color-success)',
             boxShadow: '0 0 6px var(--color-success)',
           }} />
-          HIPAA Compliant
+          HIPAA-aligned
           <span style={{ marginLeft: 'auto', color: 'var(--color-text-muted)' }}>v1.0</span>
         </div>
       </div>
